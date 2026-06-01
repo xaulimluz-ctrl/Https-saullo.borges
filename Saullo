@@ -1,0 +1,14 @@
+const copas = [
+  { ano: 2002, campeao: "Brasil" },
+  { ano: 2006, campeao: "Itália" },
+  { ano: 2010, campeao: "Espanha" },
+  { ano: 2014, campeao: "Alemanha" },
+  { ano: 2018, campeao: "França" },
+  { ano: 2022, campeao: "Argentina" }
+];
+
+console.log("Campeões das últimas Copas do Mundo:");
+
+for (let copa of copas) {
+  console.log(`${copa.ano}: ${copa.campeao}`);
+}
